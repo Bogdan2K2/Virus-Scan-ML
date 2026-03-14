@@ -24,13 +24,14 @@ import zipfile
 from pathlib import Path
 from typing import Optional, Tuple
 
-REPO_URL = "https://github.com/Bogdan2K2/Virus Scanner.git"
+REPO_SLUG = "Virus-Scanner"
+REPO_URL = f"https://github.com/Bogdan2K2/{REPO_SLUG}.git"
 REPO_DIR_NAME = "Virus Scanner"
 REPO_BRANCH = "main"
-REPO_ZIP_URL = f"https://github.com/Bogdan2K2/Virus Scanner/archive/refs/heads/{REPO_BRANCH}.zip"
+REPO_ZIP_URL = f"https://github.com/Bogdan2K2/{REPO_SLUG}/archive/refs/heads/{REPO_BRANCH}.zip"
 FRONTEND_URL = "http://127.0.0.1:3000"
 RANDOM_FOREST_MODEL_RAW_URL = (
-    "https://raw.githubusercontent.com/Bogdan2K2/Virus Scanner/main/"
+    f"https://raw.githubusercontent.com/Bogdan2K2/{REPO_SLUG}/main/"
     "virus-scanner/models/random_forest_malware_model.joblib"
 )
 
@@ -76,7 +77,7 @@ def has_local_fullstack_layout(root: Path) -> bool:
 
 def _find_layout_candidates(base: Path) -> list[Path]:
     candidates: list[Path] = []
-    for candidate_name in ("Virus Scanner-main", "Virus Scanner", REPO_DIR_NAME):
+    for candidate_name in (f"{REPO_SLUG}-main", REPO_DIR_NAME, REPO_SLUG):
         candidate = base / candidate_name
         if has_local_fullstack_layout(candidate):
             candidates.append(candidate)
