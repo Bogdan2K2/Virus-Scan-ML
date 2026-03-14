@@ -24,18 +24,18 @@ import zipfile
 from pathlib import Path
 from typing import Optional, Tuple
 
-REPO_URL = "https://github.com/Bogdan2K2/Virus-Scan-ML.git"
-REPO_DIR_NAME = "Virus-Scan-ML"
+REPO_URL = "https://github.com/Bogdan2K2/Virus Scanner.git"
+REPO_DIR_NAME = "Virus Scanner"
 REPO_BRANCH = "main"
-REPO_ZIP_URL = f"https://github.com/Bogdan2K2/Virus-Scan-ML/archive/refs/heads/{REPO_BRANCH}.zip"
+REPO_ZIP_URL = f"https://github.com/Bogdan2K2/Virus Scanner/archive/refs/heads/{REPO_BRANCH}.zip"
 FRONTEND_URL = "http://127.0.0.1:3000"
 RANDOM_FOREST_MODEL_RAW_URL = (
-    "https://raw.githubusercontent.com/Bogdan2K2/Virus-Scan-ML/main/"
-    "m-virus/models/random_forest_malware_model.joblib"
+    "https://raw.githubusercontent.com/Bogdan2K2/Virus Scanner/main/"
+    "virus-scanner/models/random_forest_malware_model.joblib"
 )
 
 
-def message_box(text: str, title: str = "Start_MVirus_App") -> None:
+def message_box(text: str, title: str = "Start_Virus_Scanner_App") -> None:
     """Show a Windows message box and also print to stdout."""
     print(text)
     try:
@@ -71,12 +71,12 @@ def run_command(args: list[str], cwd: Path | None = None, timeout: int = 180) ->
 
 def has_local_fullstack_layout(root: Path) -> bool:
     """Return True if root looks like unpacked app bundle."""
-    return (root / "m-virus").exists() and (root / "m-virus-ui").exists()
+    return (root / "virus-scanner").exists() and (root / "virus-scanner-ui").exists()
 
 
 def _find_layout_candidates(base: Path) -> list[Path]:
     candidates: list[Path] = []
-    for candidate_name in ("Virus-Scan-ML-main", "Virus-Scan-ML", REPO_DIR_NAME):
+    for candidate_name in ("Virus Scanner-main", "Virus Scanner", REPO_DIR_NAME):
         candidate = base / candidate_name
         if has_local_fullstack_layout(candidate):
             candidates.append(candidate)
@@ -107,7 +107,7 @@ def _download_repo_zip(base: Path) -> Path:
     if candidates:
         return candidates[0]
 
-    raise RuntimeError("Downloaded ZIP is missing expected folders 'm-virus' and 'm-virus-ui'.")
+    raise RuntimeError("Downloaded ZIP is missing expected folders 'virus-scanner' and 'virus-scanner-ui'.")
 
 
 def resolve_repo_root(base: Path) -> Path:
@@ -744,8 +744,8 @@ def main() -> int:
     # Best-effort update: never block startup when offline or git is unavailable.
     update_repo(repo_root)
 
-    backend_dir = repo_root / "m-virus"
-    frontend_dir = repo_root / "m-virus-ui"
+    backend_dir = repo_root / "virus-scanner"
+    frontend_dir = repo_root / "virus-scanner-ui"
 
     missing = []
     if not backend_dir.exists():

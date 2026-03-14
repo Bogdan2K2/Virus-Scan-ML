@@ -112,7 +112,7 @@ curl http://localhost:8000/health
 
 ### **Option 2: Full Stack - Docker (Recommended)**
 ```bash
-cd a:/Documents/m-virus
+cd a:/Documents/virus-scanner
 docker-compose up -d
 # Starts both API (port 8000) and React (port 3000)
 ```
@@ -121,7 +121,7 @@ docker-compose up -d
 ```bash
 # Terminal 1: Backend (already running)
 # Terminal 2: Frontend
-cd a:/Documents/m-virus
+cd a:/Documents/virus-scanner
 npx create-react-app malware-detector-ui
 cd malware-detector-ui
 npm install axios
@@ -151,7 +151,7 @@ npm start
 
 **Python Environment**
 ```
-Location: a:/Documents/m-virus/.venv
+Location: a:/Documents/virus-scanner/.venv
 Type: Virtual Environment
 Python Version: 3.11
 Status: ✅ Configured & Active
@@ -174,7 +174,7 @@ python-multipart==0.0.6 ✅ File uploads
 ## 📂 File Structure
 
 ```
-a:/Documents/m-virus/
+a:/Documents/virus-scanner/
 ├── ✅ Core Files
 │   ├── xgboost_malware_detector.py        Trained model creator
 │   ├── api_backend.py                     FastAPI server

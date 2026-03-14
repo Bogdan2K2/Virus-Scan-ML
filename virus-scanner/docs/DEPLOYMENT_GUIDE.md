@@ -35,7 +35,7 @@
 #### 1. Start Backend API
 
 ```bash
-cd a:/Documents/m-virus
+cd a:/Documents/virus-scanner
 
 # Install dependencies
 A:.venv/Scripts/pip install -r requirements-api.txt
@@ -106,7 +106,7 @@ npm start
 #### 1. Build & Run with Docker Compose
 
 ```bash
-cd a:/Documents/m-virus
+cd a:/Documents/virus-scanner
 
 docker-compose up -d
 ```

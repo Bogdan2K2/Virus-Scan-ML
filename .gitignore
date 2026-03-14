@@ -23,7 +23,7 @@ pnpm-debug.log*
 build/
 dist/
 *.spec
-_build_Start_MVirus_App/
+_build_Start_Virus_Scanner_App/
 
 # OS / editor
 .DS_Store
@@ -43,18 +43,18 @@ reports/contact_messages.txt
 *.log
 
 # Large datasets excluded from repo snapshot
-m-virus/bodmas/
-m-virus/ember_dataset/
-m-virus/ember_dataset_2017_2/
-m-virus/ember_dataset_2018_2/
-m-virus/reports/
-m-virus/.venv/
-m-virus-ui/node_modules/
-m-virus-ui/build/
+virus-scanner/bodmas/
+virus-scanner/ember_dataset/
+virus-scanner/ember_dataset_2017_2/
+virus-scanner/ember_dataset_2018_2/
+virus-scanner/reports/
+virus-scanner/.venv/
+virus-scanner-ui/node_modules/
+virus-scanner-ui/build/
 
 # Auth database
-m-virus/backend/auth.db
-m-virus/backend/auth.db-*
+virus-scanner/backend/auth.db
+virus-scanner/backend/auth.db-*
 
 # Runtime-normalized LightGBM model copies
-m-virus/models/*.lf
+virus-scanner/models/*.lf

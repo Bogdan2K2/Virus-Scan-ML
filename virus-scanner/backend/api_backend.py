@@ -97,7 +97,7 @@ MAX_ARCHIVE_MEMBER_BYTES = int(os.getenv("MAX_ARCHIVE_MEMBER_BYTES", "26214400")
 MAX_ARCHIVE_SCAN_FILES = int(os.getenv("MAX_ARCHIVE_SCAN_FILES", "1000"))
 ARCHIVE_SUPPORTED_FORMATS = [".zip", ".tar", ".tar.gz", ".tar.bz2", ".tar.xz", ".rar", ".7z"]
 FRONTEND_BUILD_DIR = Path(
-    os.getenv("FRONTEND_BUILD_DIR", str(PROJECT_ROOT.parent / "m-virus-ui" / "build"))
+    os.getenv("FRONTEND_BUILD_DIR", str(PROJECT_ROOT.parent / "virus-scanner-ui" / "build"))
 ).resolve()
 FRONTEND_INDEX_FILE = FRONTEND_BUILD_DIR / "index.html"
 FRONTEND_STATIC_DIR = FRONTEND_BUILD_DIR / "static"

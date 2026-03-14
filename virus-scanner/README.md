@@ -18,7 +18,7 @@ End-to-end local stack for malware classification using EMBER-style features:
 ### 1) Start API
 
 ```powershell
-cd a:\Documents\m-virus
+cd a:\Documents\virus-scanner
 .\.venv\Scripts\python.exe -m backend.api_backend
 ```
 

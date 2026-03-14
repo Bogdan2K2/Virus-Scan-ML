@@ -59,7 +59,7 @@ You now have a **fully functional malware detection system** with:
 
 ### **Option A: Docker (30 seconds)**
 ```bash
-cd a:/Documents/m-virus
+cd a:/Documents/virus-scanner
 docker-compose up -d
 ```
 - Backend: http://localhost:8000 ✓
@@ -171,7 +171,7 @@ GET /docs                 → Swagger API explorer
 ## 🔧 Environment Setup
 
 **Python Environment** ✅
-- Path: `a:/Documents/m-virus/.venv`
+- Path: `a:/Documents/virus-scanner/.venv`
 - Python: 3.11
 - Status: Configured & active
 

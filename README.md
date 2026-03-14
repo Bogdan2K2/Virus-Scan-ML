@@ -1,6 +1,6 @@
-# Virus-Scan-ML
+# Virus Scanner
 
-Virus-Scan-ML is a cybersecurity project that combines machine learning malware detection, archive scanning, and URL phishing analysis in a single stack. The repository includes trained models, a FastAPI backend, a React frontend, and a Windows launcher for starting the app locally.
+Virus Scanner is a cybersecurity project that combines machine learning malware detection, archive scanning, and URL phishing analysis in a single stack. The repository includes trained models, a FastAPI backend, a React frontend, and a Windows launcher for starting the app locally.
 
 ## Highlights
 
@@ -12,17 +12,17 @@ Virus-Scan-ML is a cybersecurity project that combines machine learning malware 
 
 ## Project Layout
 
-- `m-virus/` - backend API, ML models, training scripts, documentation, and Docker files
-- `m-virus-ui/` - React user interface
-- `start_mvirus_fullstack.py` - local launcher that starts backend and frontend
-- `Start_MVirus_App.exe` - packaged Windows launcher
+- `virus-scanner/` - backend API, ML models, training scripts, documentation, and Docker files
+- `virus-scanner-ui/` - React user interface
+- `start_virus_scanner_fullstack.py` - local launcher that starts backend and frontend
+- `Start_Virus_Scanner_App.exe` - packaged Windows launcher
 
 ## Quick Start
 
 ### 1. Start the backend
 
 ```powershell
-cd m-virus
+cd virus-scanner
 py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
@@ -38,7 +38,7 @@ The API will be available at:
 ### 2. Start the frontend
 
 ```powershell
-cd ..\m-virus-ui
+cd ..\virus-scanner-ui
 npm install
 $env:REACT_APP_API_URL="http://localhost:8000"
 npm start
@@ -49,7 +49,7 @@ npm start
 Install optional backend dependencies if you want PE extraction or extended archive support:
 
 ```powershell
-cd ..\m-virus
+cd ..\virus-scanner
 .\.venv\Scripts\pip.exe install -r config/requirements-optional.txt
 ```
 
@@ -63,10 +63,10 @@ cd ..\m-virus
 
 ## Documentation
 
-- [Quick start](m-virus/docs/QUICK_START.md)
-- [Model report](m-virus/docs/MODEL_REPORT.md)
-- [Integration guide](m-virus/docs/INTEGRATION_GUIDE.md)
-- [Deployment guide](m-virus/docs/DEPLOYMENT_GUIDE.md)
+- [Quick start](virus-scanner/docs/QUICK_START.md)
+- [Model report](virus-scanner/docs/MODEL_REPORT.md)
+- [Integration guide](virus-scanner/docs/INTEGRATION_GUIDE.md)
+- [Deployment guide](virus-scanner/docs/DEPLOYMENT_GUIDE.md)
 
 ## Tech Stack
 

@@ -3,7 +3,7 @@
 ## 1. Start API (local)
 
 ```powershell
-cd a:\Documents\m-virus
+cd a:\Documents\virus-scanner
 .\.venv\Scripts\python.exe -m backend.api_backend
 ```
 

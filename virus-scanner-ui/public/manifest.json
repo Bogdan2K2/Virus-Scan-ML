@@ -1,9 +1,9 @@
 {
-  "short_name": "MDO",
-  "name": "Malware Detection Observatory",
+  "short_name": "VS",
+  "name": "Virus Scanner",
   "icons": [
     {
-      "src": "malware-observatory-icon.svg",
+      "src": "virus-scanner-icon.svg",
       "type": "image/svg+xml",
       "sizes": "any"
     },

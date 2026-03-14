@@ -18,7 +18,7 @@
 ### **Way 1: Full Docker Stack (Easiest - 30 seconds)**
 
 ```bash
-cd a:/Documents/m-virus
+cd a:/Documents/virus-scanner
 docker-compose up -d
 ```
 
@@ -36,7 +36,7 @@ docker-compose up -d
 curl http://localhost:8000/health
 
 # If not running:
-cd a:/Documents/m-virus
+cd a:/Documents/virus-scanner
 A:.venv/Scripts/python.exe api_backend.py
 ```
 
@@ -87,7 +87,7 @@ kubectl apply -f deployment.yaml
 ## 📚 Project Structure
 
 ```
-a:/Documents/m-virus/
+a:/Documents/virus-scanner/
 ├── 🎯 Core Project Files
 │   ├── xgboost_malware_detector.py       (Training script)
 │   ├── api_backend.py                    (FastAPI server)

@@ -11,7 +11,7 @@ const LoginGate = ({ apiBase, onAuthenticated }) => {
   const [confirmPassword, setConfirmPassword] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
-  const iconSrc = `${process.env.PUBLIC_URL || ''}/malware-observatory-icon.svg`;
+  const iconSrc = `${process.env.PUBLIC_URL || ''}/virus-scanner-icon.svg`;
 
   const title = useMemo(() => (
     mode === 'login' ? 'Autentificare' : 'Creare cont'
@@ -71,9 +71,9 @@ const LoginGate = ({ apiBase, onAuthenticated }) => {
     <div className="login-root">
       <div className="login-card">
         <div className="login-brand">
-          <img className="login-brand-icon" src={iconSrc} alt="M-Virus icon" />
+          <img className="login-brand-icon" src={iconSrc} alt="Virus Scanner icon" />
           <div>
-            <h1 className="login-title">Malware Detection Observatory</h1>
+            <h1 className="login-title">Virus Scanner</h1>
             <p className="login-subtitle">Conecteaza-te pentru a accesa dashboard-ul de analiza malware.</p>
           </div>
         </div>

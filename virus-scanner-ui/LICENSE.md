@@ -1,6 +1,6 @@
 # Proprietary Software License
 
-Copyright (c) 2026 M-Virus Team. All rights reserved.
+Copyright (c) 2026 Virus Scanner Team. All rights reserved.
 
 This software and associated source code (the "Software") are proprietary and confidential.
 

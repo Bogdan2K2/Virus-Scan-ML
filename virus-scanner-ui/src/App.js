@@ -4,9 +4,9 @@ import MalwareDetector from './components/MalwareDetector';
 import LoginGate from './components/LoginGate';
 import AdminPage from './components/AdminPage';
 
-const AUTH_TOKEN_STORAGE_KEY = 'm-virus-auth-token';
-const AUTH_USER_STORAGE_KEY = 'm-virus-auth-user';
-const AUTH_ADMIN_STORAGE_KEY = 'm-virus-auth-is-admin';
+const AUTH_TOKEN_STORAGE_KEY = 'virus-scanner-auth-token';
+const AUTH_USER_STORAGE_KEY = 'virus-scanner-auth-user';
+const AUTH_ADMIN_STORAGE_KEY = 'virus-scanner-auth-is-admin';
 
 const routeFromPath = () => {
   const path = window.location.pathname.toLowerCase();
